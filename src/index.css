@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-neutral-100 text-neutral-900 antialiased;
+  }
+
+  button:not(:disabled),
+  select {
+    @apply cursor-pointer;
+  }
+
+  :is(button, input, select):focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue-600;
+  }
+}

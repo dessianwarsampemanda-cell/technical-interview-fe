@@ -1,0 +1,47 @@
+{
+  "store": "Boutique Store",
+  "language": "Language",
+  "image": "Image",
+  "search": {
+    "label": "Search products",
+    "placeholder": "Enter a product name",
+    "empty": "No matching products."
+  },
+  "products": {
+    "earphones": "Wireless Bluetooth Earphones",
+    "smartwatch": "Smartwatch",
+    "powerbank": "Portable Charger",
+    "mouse": "Wireless Mouse",
+    "keyboard": "Mechanical Keyboard",
+    "webcam": "Webcam",
+    "usb": "USB Flash Drive",
+    "speaker": "Desktop Speaker"
+  },
+  "cart": {
+    "title": "Shopping cart",
+    "add": "Add to cart",
+    "added": "{{product}} added to your cart.",
+    "empty": "Your cart is empty.",
+    "quantity": "Quantity for {{product}}",
+    "decrease": "Decrease quantity for {{product}}",
+    "increase": "Increase quantity for {{product}}",
+    "totalQuantity_one": "{{count}} item",
+    "totalQuantity_other": "{{count}} items",
+    "totalPrice": "Total",
+    "remove": "Remove",
+    "removeItem": "Remove {{product}}",
+    "removeTitle": "Remove item?",
+    "removeMessage": "Remove {{product}} from your cart?",
+    "checkout": "Checkout",
+    "checkoutTitle": "Confirm checkout?",
+    "checkoutMessage_one": "Your cart has {{count}} item totaling {{total}}. Proceed to checkout?",
+    "checkoutMessage_other": "Your cart has {{count}} items totaling {{total}}. Proceed to checkout?",
+    "successTitle": "Checkout successful",
+    "successMessage": "Thank you for your purchase."
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirmCheckout": "Confirm checkout"
+  }
+}

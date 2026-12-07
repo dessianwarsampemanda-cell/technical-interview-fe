@@ -1,0 +1,4 @@
+1. multi bahasa
+2. pakai tailwind
+3. responsive?
+4. mempertahankan konsistensi style

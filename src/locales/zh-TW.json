@@ -1,0 +1,45 @@
+{
+  "store": "精品商店",
+  "language": "語言",
+  "image": "圖片",
+  "search": {
+    "label": "搜尋商品",
+    "placeholder": "輸入商品名稱",
+    "empty": "找不到符合的商品。"
+  },
+  "products": {
+    "earphones": "無線藍牙耳機",
+    "smartwatch": "智慧手錶",
+    "powerbank": "便攜式充電器",
+    "mouse": "無線滑鼠",
+    "keyboard": "機械鍵盤",
+    "webcam": "網路攝影機",
+    "usb": "USB隨身碟",
+    "speaker": "桌面擴音器"
+  },
+  "cart": {
+    "title": "購物車",
+    "add": "加入購物車",
+    "added": "已將「{{product}}」加入購物車。",
+    "empty": "購物車是空的。",
+    "quantity": "{{product}}的數量",
+    "decrease": "減少{{product}}的數量",
+    "increase": "增加{{product}}的數量",
+    "totalQuantity": "商品總數：{{count}} 件",
+    "totalPrice": "總計",
+    "remove": "移除",
+    "removeItem": "移除{{product}}",
+    "removeTitle": "移除商品？",
+    "removeMessage": "確定要從購物車移除「{{product}}」嗎？",
+    "checkout": "結帳",
+    "checkoutTitle": "確認結帳？",
+    "checkoutMessage": "購物車內有 {{count}} 件商品，總金額為 {{total}}。確定要結帳嗎？",
+    "successTitle": "結帳成功",
+    "successMessage": "感謝您的購買。"
+  },
+  "actions": {
+    "cancel": "取消",
+    "close": "關閉",
+    "confirmCheckout": "確認結帳"
+  }
+}
